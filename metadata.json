@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 진상 감별사",
+  "description": "24시간 심야 네온 편의점에서 신분증, 유통기한, 영수증의 모순을 찾아 진상 손님을 가려내는 서류 심사 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
